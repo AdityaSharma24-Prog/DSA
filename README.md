@@ -1,6 +1,6 @@
-# 🚀 Data Structures & Algorithms (C++) — 2027 Streak
+# 🚀 Data Structures & Algorithms (C++)
 
-Welcome to my **DSA repository**, where I consistently document my daily **Data Structures and Algorithms** problem-solving journey in **C++** throughout **2027**.
+Welcome to my **DSA repository**, where I consistently document my daily **Data Structures and Algorithms** problem-solving journey in **C++**.
 
 The goal of this repository is simple: **stay consistent, build strong fundamentals, and keep both LeetCode and GitHub green every single day.**
 
